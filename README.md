@@ -7,3 +7,11 @@ Presenta el propósito y los conocimientos, habilidades o competencias que se es
 
 ## Sección de estudio
 Espacio destinado a la consulta del material académico y recursos de aprendizaje correspondientes a cada módulo. Se recomienda revisar y estudiar estos contenidos para fortalecer los conocimientos adquiridos y prepararse para la evaluación.
+
+## Temas
+- Redes
+- Computo en la nube
+- Ciberseguridad
+- Java
+- IA
+- Análisis de datos
